@@ -1,0 +1,47 @@
+# Скопируйте этот файл в config.properties и вставьте свой токен.
+# config.properties уже в .gitignore. Не коммитьте токен!
+
+# ---- VK API ----
+# Пользовательский токен (users.search не работает с сервисным ключом)
+vk.api.token=<INSERT TOKEN HERE>
+vk.api.version=5.199
+vk.api.base-url=https://api.vk.com/method/
+# Минимальный интервал между запросами, мс (VK разрешает 3 запроса в секунду)
+vk.api.request-delay-ms=350
+# Повторы при временных ошибках (VK error 6/9/10, HTTP 5xx, сетевые сбои)
+vk.api.max-retries=3
+vk.api.timeout-seconds=30
+
+# ---- Поиск пользователей (вариант 2: Ростов-на-Дону) ----
+search.city-id=119
+search.city-name=Ростов-на-Дону
+search.target-users=5000
+# По этим возрастам поиск делится на части
+search.age-from=14
+search.age-to=80
+# Сколько открытых профилей проверять при поиске максимума друзей (0 значит все)
+selection.max-candidates=0
+
+# ---- Статистика ----
+stats.friends-sample-size=50
+stats.wall-posts=100
+stats.top-cities=5
+stats.top-groups=10
+stats.top-posts=3
+
+# ---- Экспорт ----
+export.dir=exports
+export.csv=true
+
+# ---- Демо-режим: java -jar target/vk-api-client.jar --mock ----
+# Данные генерирует локальная заглушка VK API, токен не нужен.
+# С одним и тем же seed данные одинаковые
+mock.seed=42
+# Сколько жителей города сгенерировать
+mock.population=80000
+# true: отвечать ошибкой 6, если запросов больше 3 в секунду, как настоящий VK
+mock.emulate-rate-limit=false
+# Искусственная задержка ответа заглушки, мс
+mock.latency-ms=0
+# Пауза клиента между запросами в демо-режиме (по умолчанию 0, при эмуляции лимита 350)
+#mock.request-delay-ms=0

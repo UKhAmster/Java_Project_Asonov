@@ -1,0 +1,6 @@
+{"response":{"count":250,"items":[
+ {"id":1,"owner_id":42,"from_id":42,"date":1730640000,"text":"Привет, мир!\nВторая строка","post_type":"post",
+  "likes":{"count":10,"user_likes":0},"reposts":{"count":2},"comments":{"count":3},"views":{"count":500}},
+ {"id":2,"owner_id":42,"from_id":42,"date":1730650000,"text":"","post_type":"copy","copy_history":[{"id":9}],
+  "likes":{"count":1},"reposts":{"count":0}}
+]}}

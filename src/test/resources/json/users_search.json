@@ -1,0 +1,5 @@
+{"response":{"count":1834,"items":[
+ {"id":101,"first_name":"Анна","last_name":"Петрова","can_access_closed":true,"is_closed":false,"city":{"id":119,"title":"Ростов-на-Дону"}},
+ {"id":102,"first_name":"Олег","last_name":"Смирнов","can_access_closed":false,"is_closed":true},
+ {"id":103,"first_name":"DELETED","last_name":"","deactivated":"deleted"}
+]}}

@@ -1,0 +1,4 @@
+{"response":{"count":2,"items":[
+ {"id":301,"name":"Клуб, \"любителей\" Java","screen_name":"java_club","is_closed":0,"type":"group","members_count":15432,"city":{"id":119,"title":"Ростов-на-Дону"}},
+ {"id":302,"name":"Заблокированное","screen_name":"club302","is_closed":1,"type":"page","deactivated":"banned"}
+]}}

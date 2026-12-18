@@ -1,0 +1,5 @@
+{"response":{"count":3,"items":[
+ {"id":201,"first_name":"Пётр","last_name":"Петров","can_access_closed":true,"is_closed":false,"city":{"id":1,"title":"Москва"},"track_code":"abc"},
+ {"id":202,"first_name":"Мария","last_name":"Иванова","can_access_closed":false,"is_closed":true},
+ {"id":203,"first_name":"Иван","last_name":"Сидоров","deactivated":"banned"}
+]}}

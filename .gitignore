@@ -1,0 +1,30 @@
+# Приватные данные
+config.properties
+.env
+*.env
+
+# Логи и результаты экспорта
+logs/
+exports/
+*.log
+statistics_*.json
+friends_*.csv
+groups_*.csv
+
+# Сборка
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+__MACOSX/
